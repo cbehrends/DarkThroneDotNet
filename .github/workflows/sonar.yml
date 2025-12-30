@@ -52,7 +52,7 @@ jobs:
           # 1. Start Analysis
           # Defines source root, exclusions for migrations/tests, and coverage file locations
           dotnet-sonarscanner begin `
-            /k:"cbehrends_DarkThrone" `
+            /k:"cbehrends_DarkThroneDotNet" `
             /o:"cbehrends" `
             /d:sonar.host.url="https://sonarcloud.io" `
             /d:sonar.token="${{ secrets.SONAR_TOKEN }}" `
