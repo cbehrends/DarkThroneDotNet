@@ -1,0 +1,13 @@
+<Solution>
+    <Folder Name="/Hosting/">
+        <Project Path="src\DarkThrone.IntegrationTests/DarkThrone.IntegrationTests.csproj" />
+        <Project Path="src\DarkThrone.BFF.UnitTests\DarkThrone.BFF.UnitTests.csproj" />
+        <Project Path="src\DarkThrone.BFF\DarkThrone.BFF.csproj" />
+    </Folder>
+    <Folder Name="/Infrastructure/">
+        <Project Path="src/DarkThrone.SharedKernel/DarkThrone.SharedKernel.csproj" />
+        <Project Path="src/DarkThrone.SharedKernel.UnitTests/DarkThrone.SharedKernel.UnitTests.csproj" />
+    </Folder>
+    <Project Path="src/AppHost/AppHost.csproj" />
+    <Project Path="src/DarkThrone.API/DarkThrone.API.csproj" />
+</Solution>
